@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temporizador de Tarea y Juego</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="timer-container">
+        <h1 id="time-display">05:00</h1>
+    </div>
+
+    <div class="progress-container">
+        <div id="progress-bar-red" class="progress-bar red" style="width: 0%;">
+            <span class="label" data-label-id="tarea">Tarea</span>
+        </div>
+        <div id="progress-bar-green" class="progress-bar green" style="width: 100%;">
+            <span class="label" data-label-id="juego">Juego</span>
+        </div>
+    </div>
+
+    <div class="button-container">
+        <button id="start-button">Iniciar</button>
+        <button id="pause-button" disabled>Pausar</button>
+        <button id="reset-button">Reiniciar</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
